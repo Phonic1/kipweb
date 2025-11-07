@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Make brushing fun with Kip the Koala! A gentle, ad-free app that turns toothbrushing into a joyful daily routine for kids.">
+    <meta name="theme-color" content="#A8D5BA">
+    <title>Koala-Kip Brush Time! - Make Brushing Fun with Kip the Koala</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet"></noscript>
+</head>
+<body>
+    <header role="banner">
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="logo" role="img" aria-label="Koala-Kip logo">Koala-Kip</div>
+            <ul role="list">
+                <li><a href="#home" aria-current="page">Home</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="for-parents.html">For Parents</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="about-kip.html">About Kip</a></li>
+                <li><a href="download.html">Download</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home" role="main">
+        <section class="hero" aria-labelledby="hero-heading">
+            <h1 id="hero-heading">Make Brushing Fun with Kip the Koala!</h1>
+            <p>Turn brushing time into a calm, joyful daily routine.</p>
+            <div class="download-buttons">
+                <a href="https://apps.apple.com" class="btn" role="button" aria-label="Download Koala-Kip on the App Store">Download on App Store</a>
+                <a href="https://play.google.com" class="btn" role="button" aria-label="Get Koala-Kip on Google Play">Get it on Google Play</a>
+            </div>
+            <div class="demo">
+                <div class="video-placeholder">
+                    <video id="kip-video" width="25%" muted autoplay loop playsinline aria-label="Kip the Koala demonstration video">
+                        <source src="video1.mp4" type="video/mp4">
+                        <p>Your browser does not support the video tag.</p>
+                    </video>
+                    <audio id="kip-audio" aria-label="Kip's cheerful music">
+                        <source src="mp31.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+            </div>
+            <div class="floating-elements" aria-hidden="true">
+                <div class="leaf">🍃</div>
+                <div class="leaf">🍃</div>
+            </div>
+        </section>
+
+        <section class="features" aria-labelledby="features-heading">
+            <h2 id="features-heading" class="sr-only">Key Features</h2>
+            <article class="feature">
+                <img src="images/timer-ui.png" alt="" class="icon" loading="lazy" onerror="this.style.display='none'">
+                <h3>2-Minute Brushing Timer</h3>
+                <p>Guided timing for effective brushing.</p>
+            </article>
+            <article class="feature">
+                <img src="images/kip-koala.png" alt="" class="icon" loading="lazy" onerror="this.style.display='none'">
+                <h3>Friendly Koala Encouragement</h3>
+                <p>Kip cheers you on every step.</p>
+            </article>
+            <article class="feature">
+                <span class="icon" role="img" aria-label="Rainbow">🌈</span>
+                <h3>Rewards & Progress Tracking</h3>
+                <p>Earn stars and track streaks.</p>
+            </article>
+        </section>
+
+        <section class="cta" aria-labelledby="cta-heading">
+            <h2 id="cta-heading">Brush with Kip today — turn battles into smiles.</h2>
+            <a href="download.html" class="btn primary" role="button">Get Started</a>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; Koala-Kip 2025</p>
+        <nav aria-label="Footer navigation">
+            <ul role="list">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Press Kit</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
